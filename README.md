@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-I'm Daniel, a third-year undergraduate Statistics and Data Science student at Yale College.
+I'm Daniel, a Statistics and Data Science student at Yale College.
 <!--
 **danielyuhanwang/danielyuhanwang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
